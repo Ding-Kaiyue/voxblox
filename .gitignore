@@ -52,3 +52,15 @@ autolintc
 docs/_build
 docs/doxyoutput
 docs/api
+
+# Codex local marker
+.codex
+
+# CMake / build artifacts
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
